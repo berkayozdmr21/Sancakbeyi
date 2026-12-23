@@ -8,7 +8,7 @@
 
 Telefon ve tarayıcı için üç boyutlu atlı savaş ve fetih oyunu
 
-<a href="https://github.com/user-attachments/assets/87419dd1-f38d-43f2-9ea0-a4ce5c63faa2"><img src="docs/oynanis.webp" width="800" alt="Oynanıştan kısa görüntüler"></a>
+<a href="#fragman"><img src="docs/oynanis.webp" width="800" alt="Oynanıştan kısa görüntüler"></a>
 
 </div>
 
