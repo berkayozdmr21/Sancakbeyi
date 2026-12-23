@@ -16,6 +16,8 @@ Telefon ve tarayıcı için üç boyutlu atlı savaş ve fetih oyunu
 
 https://github.com/user-attachments/assets/87419dd1-f38d-43f2-9ea0-a4ce5c63faa2
 
+Oynatıcı açılmazsa [videoyu indir](docs/fragman.mp4).
+
 ## Oyun
 
 Küçük bir uç beyliğinin başındasın. Köylerden asker topla, haritada ordunu yürüt, eşkıyayı dağıt, gözüne kestirdiğin kaleyi kuşat. Savaş başladığında kamera omzunun arkasına iner: atı sen sürer, kılıcı sen savurur, yayı sen gerersin.
