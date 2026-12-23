@@ -1,0 +1,9 @@
+{
+  "appId": "com.sancakbeyi.oyun",
+  "appName": "Sancakbeyi",
+  "webDir": "www",
+  "backgroundColor": "#12100d",
+  "zoomEnabled": false,
+  "android": { "allowMixedContent": false, "webContentsDebuggingEnabled": false },
+  "ios": { "contentInset": "never", "scrollEnabled": false, "allowsLinkPreview": false }
+}

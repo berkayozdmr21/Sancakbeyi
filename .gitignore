@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+*.apk
+*.aab
+*.ipa
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db
