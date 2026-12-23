@@ -8,11 +8,13 @@
 
 Telefon ve tarayıcı için üç boyutlu atlı savaş ve fetih oyunu
 
-<a href="docs/fragman.mp4"><img src="docs/oynanis.webp" width="800" alt="Oynanıştan kısa görüntüler"></a>
-
-[**▶ Fragmanı izle (38 saniye)**](docs/fragman.mp4)
+<a href="https://github.com/user-attachments/assets/87419dd1-f38d-43f2-9ea0-a4ce5c63faa2"><img src="docs/oynanis.webp" width="800" alt="Oynanıştan kısa görüntüler"></a>
 
 </div>
+
+## Fragman
+
+https://github.com/user-attachments/assets/87419dd1-f38d-43f2-9ea0-a4ce5c63faa2
 
 ## Oyun
 
