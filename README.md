@@ -8,7 +8,7 @@
 
 Telefon ve tarayıcı için üç boyutlu atlı savaş ve fetih oyunu
 
-[![Fragmanı izle](docs/oynanis.webp)](docs/fragman.mp4)
+<a href="docs/fragman.mp4"><img src="docs/oynanis.webp" width="800" alt="Oynanıştan kısa görüntüler"></a>
 
 [**▶ Fragmanı izle (38 saniye)**](docs/fragman.mp4)
 
@@ -18,9 +18,8 @@ Telefon ve tarayıcı için üç boyutlu atlı savaş ve fetih oyunu
 
 Küçük bir uç beyliğinin başındasın. Köylerden asker topla, haritada ordunu yürüt, eşkıyayı dağıt, gözüne kestirdiğin kaleyi kuşat. Savaş başladığında kamera omzunun arkasına iner: atı sen sürer, kılıcı sen savurur, yayı sen gerersin.
 
-| | |
-|:---:|:---:|
 | ![Meydan savaşı](docs/savas.jpg) | ![At üstünde okçuluk](docs/okcu.jpg) |
+|:---:|:---:|
 | **Meydan savaşı.** Yüzlerce asker, süvari hücumu, saf ve hilal düzeni | **At üstünde yay.** Ok yayının düşüşü ve atının hızı isabeti etkiler |
 | ![Kale kuşatması](docs/kusatma.jpg) | ![Kale savunması](docs/savunma.jpg) |
 | **Kuşatma.** Koçbaşını kapıya sür ya da surda gedik aç | **Savunma.** Kar altında, avluda son saf |
